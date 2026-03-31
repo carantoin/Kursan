@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kursan", "Kursan\Kursan.csproj", "{183146EC-DD4B-4900-9CA6-D7039D353998}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KursanC", "KursanC\KursanC.csproj", "{43D4744A-A7FC-4BE2-9F30-F56B13AC1E64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{183146EC-DD4B-4900-9CA6-D7039D353998}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{183146EC-DD4B-4900-9CA6-D7039D353998}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{183146EC-DD4B-4900-9CA6-D7039D353998}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{183146EC-DD4B-4900-9CA6-D7039D353998}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43D4744A-A7FC-4BE2-9F30-F56B13AC1E64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43D4744A-A7FC-4BE2-9F30-F56B13AC1E64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43D4744A-A7FC-4BE2-9F30-F56B13AC1E64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43D4744A-A7FC-4BE2-9F30-F56B13AC1E64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {891DEEA5-0030-4494-92C0-A904332685EA}
+	EndGlobalSection
+EndGlobal
